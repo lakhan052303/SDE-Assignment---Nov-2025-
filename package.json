@@ -1,0 +1,11 @@
+{
+  "name": "sde-assignment",
+  "version": "1.0.0",
+  "description": "Software Development Engineer Assignment",
+  "main": "my-module.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
